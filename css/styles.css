@@ -1,7 +1,3 @@
-/* ==========================================================
-   Estilos del portafolio — ya vienen listos.
-   No necesitas modificarlos para la actividad.
-   ========================================================== */
 :root {
   --fondo: #0f1419;
   --tarjeta: #1a2129;
@@ -14,7 +10,18 @@
 body { font-family: system-ui, Arial, sans-serif; background: var(--fondo); color: var(--texto); line-height: 1.6; }
 a { color: var(--acento); }
 .hero { min-height: 60vh; padding: 1.5rem 8%; display: flex; flex-direction: column; }
-.nav { display: flex; justify-content: space-between; align-items: center; }
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: .9rem 8%;
+  background: var(--fondo);
+  border-bottom: 1px solid var(--tarjeta);
+}
+.seccion { scroll-margin-top: 6rem; }
 .nav ul { display: flex; gap: 1.5rem; list-style: none; }
 .nav a { color: var(--texto); text-decoration: none; }
 .nav a:hover { color: var(--acento); }
