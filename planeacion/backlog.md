@@ -13,7 +13,7 @@ Cuando crees el issue en GitHub, escribe su número en la línea **Issue:**
 
 ---
 
-## HU-01 · Menú de navegación fijo 
+## HU-01 · Menú de navegación fijo
 
 **Historia:** Como visitante del portafolio, quiero un menú fijo en la parte superior, para ir a cualquier sección sin hacer scroll.
 
@@ -29,7 +29,7 @@ Cuando crees el issue en GitHub, escribe su número en la línea **Issue:**
 
 ---
 
-## HU-02 · Sección de habilidades 
+## HU-02 · Sección de habilidades
 
 **Historia:** Como reclutador, quiero ver las habilidades técnicas del aprendiz en una lista, para evaluar rápidamente si su perfil encaja con la vacante.
 
